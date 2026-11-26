@@ -3,6 +3,9 @@
 # dependencies
 node_modules/
 
+# Ai
+.claude 
+
 # Expo
 .expo/
 dist/
