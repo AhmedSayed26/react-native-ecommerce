@@ -1,0 +1,29 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+
+@import "nativewind/theme";
+
+
+@theme {
+
+    /* colors */
+    --color-green: #0F3B30;
+    --color-light-green: #1C8850;
+    --color-cream: #F7FBF8;
+    --color-muted: #6B7280;
+    --color-accent: #1C9A4A;
+    --color-cta: #1FA85A;
+    --color-blob: #E4F4E8;
+    --color-blob-yellow: #F3E9B8;
+    --color-blob-green: #C5E4C2;
+
+    /* background colors */
+    --color-btn: #2b955a;
+}
+
+
+
+.safe-area {
+  flex: 1;;
+}
