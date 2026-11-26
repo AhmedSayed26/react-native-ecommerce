@@ -6,28 +6,6 @@ The app talks to the RouteMisr ecommerce API (`https://ecommerce.routemisr.com/a
 
 ---
 
-## Screenshots
-
-Captured from the running Expo web app at a 390×844 phone viewport.
-
-### Auth
-
-| Onboarding | Login | Register |
-| --- | --- | --- |
-| <img src="docs/screenshots/01-onboarding.png" width="220" alt="Onboarding" /> | <img src="docs/screenshots/02-login.png" width="220" alt="Login" /> | <img src="docs/screenshots/03-register.png" width="220" alt="Register" /> |
-| **Forgot password** | **Enter code** | **Reset password** |
-| <img src="docs/screenshots/04-forgot-password.png" width="220" alt="Forgot password" /> | <img src="docs/screenshots/05-enter-code.png" width="220" alt="Enter reset code" /> | <img src="docs/screenshots/06-reset-password.png" width="220" alt="Reset password" /> |
-
-### Shop
-
-| Home | Wishlist | Cart |
-| --- | --- | --- |
-| <img src="docs/screenshots/07-home.png" width="220" alt="Home" /> | <img src="docs/screenshots/08-wishlist.png" width="220" alt="Wishlist" /> | <img src="docs/screenshots/09-cart.png" width="220" alt="Cart" /> |
-| **Products** | **Product details** | |
-| <img src="docs/screenshots/10-products.png" width="220" alt="Products" /> | <img src="docs/screenshots/11-product-details.png" width="220" alt="Product details" /> | |
-
----
-
 ## Features
 
 - Onboarding splash that sends guests into login
@@ -217,9 +195,26 @@ The tab bar is a floating white bar (Home, Wishlist, Cart, Products) with green 
 
 ---
 
-## Deep linking
+## Screenshots
 
-The app scheme in `app.json` is `freshcart`.
+Captured from the running Expo web app at a 390×844 phone viewport.
+
+### Auth
+
+| Onboarding | Login | Register |
+| --- | --- | --- |
+| <img src="docs/screenshots/01-onboarding.png" width="220" alt="Onboarding" /> | <img src="docs/screenshots/02-login.png" width="220" alt="Login" /> | <img src="docs/screenshots/03-register.png" width="220" alt="Register" /> |
+| **Forgot password** | **Enter code** | **Reset password** |
+| <img src="docs/screenshots/04-forgot-password.png" width="220" alt="Forgot password" /> | <img src="docs/screenshots/05-enter-code.png" width="220" alt="Enter reset code" /> | <img src="docs/screenshots/06-reset-password.png" width="220" alt="Reset password" /> |
+
+### Shop
+
+| Home | Wishlist | Cart |
+| --- | --- | --- |
+| <img src="docs/screenshots/07-home.png" width="220" alt="Home" /> | <img src="docs/screenshots/08-wishlist.png" width="220" alt="Wishlist" /> | <img src="docs/screenshots/09-cart.png" width="220" alt="Cart" /> |
+| **Products** | **Product details** | |
+| <img src="docs/screenshots/10-products.png" width="220" alt="Products" /> | <img src="docs/screenshots/11-product-details.png" width="220" alt="Product details" /> | |
+
 
 ---
 
